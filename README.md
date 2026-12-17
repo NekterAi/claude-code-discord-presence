@@ -1,8 +1,6 @@
 # Claude Code Discord presence
 
-<!-- Tests badge. Uncomment once the repo is public and the first workflow run has finished:
 [![tests](https://github.com/NekterAi/claude-code-discord-presence/actions/workflows/tests.yml/badge.svg)](https://github.com/NekterAi/claude-code-discord-presence/actions/workflows/tests.yml)
--->
 
 <img src="art/claude_working.gif" width="160" alt="A small orange pixel mascot typing behind a laptop">
 
@@ -19,7 +17,7 @@ One Python file. Standard library only. No hooks, no changes to Claude Code, no 
 
 **Unofficial. Not affiliated with or endorsed by Anthropic or Discord. Claude and Claude Code are trademarks of Anthropic.**
 
-Tested on Windows 11 with Python 3.13 and 3.14. macOS and Linux are untested: the code for them is written, nobody has run it yet.
+Tested on Windows 11 with Python 3.13 and 3.14, where it runs every day. On macOS and Linux the test suite passes on every change, but nobody has yet watched it drive a real Discord card there.
 
 ## Set it up with Claude Code
 
@@ -55,7 +53,7 @@ You need Python 3 from python.org, the Discord desktop app (the browser version 
 
 ## macOS and Linux (untested)
 
-Nobody has run this on macOS or Linux yet. The steps should be the same with `python3`:
+The test suite passes on macOS and Linux, but nobody has yet run it against a real Discord app there. The steps should be the same with `python3`:
 
 ```
 git clone https://github.com/NekterAi/claude-code-discord-presence.git

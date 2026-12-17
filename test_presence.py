@@ -2313,7 +2313,7 @@ class RepoTests(unittest.TestCase):
         self.assertIn('<img src="art/claude_working.gif"', readme)
         self.assertTrue(os.path.isfile(os.path.join(HERE, "art", "claude_working.gif")))
         for phrase in ("## Set it up with Claude Code", "python presence.py init", "no network calls",
-                       "adds no hooks", "macOS and Linux are untested", "## Stop and uninstall",
+                       "adds no hooks", "nobody has yet watched it drive a real Discord card there", "## Stop and uninstall",
                        "original pixel art", "License: MIT"):
             self.assertIn(phrase, readme, phrase)
         # The set up section is the first one, straight after the introduction.
