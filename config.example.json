@@ -1,0 +1,26 @@
+{
+  "client_id": "1582897738344046745",
+  "plan_label": "",
+  "states": "detailed",
+  "state_images": {
+    "working": "https://raw.githubusercontent.com/NekterAi/claude-code-discord-presence/main/art/claude_working.gif",
+    "thinking": "https://raw.githubusercontent.com/NekterAi/claude-code-discord-presence/main/art/claude_thinking.gif",
+    "waiting": "https://raw.githubusercontent.com/NekterAi/claude-code-discord-presence/main/art/claude_waiting.gif",
+    "idle": "https://raw.githubusercontent.com/NekterAi/claude-code-discord-presence/main/art/claude_idle.gif"
+  },
+  "state_texts": {
+    "working": "Heads down",
+    "thinking": "Thinking it through",
+    "waiting": "Your turn",
+    "idle": "Asleep at the keyboard"
+  },
+  "small_image": "https://raw.githubusercontent.com/NekterAi/claude-code-discord-presence/main/art/badge_claude.png",
+  "small_text": "Claude Code",
+  "rotate": [
+    "all_time",
+    "today",
+    "messages_today",
+    "sessions"
+  ],
+  "rotate_seconds": 30
+}

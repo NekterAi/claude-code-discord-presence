@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Anything that could hold personal data. The tool keeps these in
+# ~/.claude-presence/, never here, but a copy must not be committed by mistake.
+config.json
+state.json*
+presence.log
+presence.lock
+archive/
